@@ -1,4 +1,4 @@
-# # Bienvenidos a nuestra librería MPointer!
+# # Bienvenidos a nuestro juego LOG!
 
 ## Creadores:
 
