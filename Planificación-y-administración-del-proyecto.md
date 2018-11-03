@@ -93,40 +93,68 @@
 # Descomposición de cada user story en tareas:
  
 Como usuario quiero soldados que interactúan con el medio.
-Tareas:
+
+* Tareas:
+-Crear soldados
+-Lograr que interactivo con objetos o enemigos que se encuentre
 
 Como usuario quiero enemigos con los cuales luchar.
-Tareas:
+
+* Tareas:
+-Crear enemigo
+-Crear población de enemigos según dificultad solicitada.
 
 Como usuario quiero una gema que me permita pasar a otro nivel.
-Tareas:
+
+* Tareas:
+-Crear función que gane el nivel
 
 Como usuario quiero que los soldados respondan a mi click
-Tareas:
+
+* Tareas:
+-Crear sistema de respuesta al click del mouse
+-Aplicar este sistema a los algoritmos desarrollados.
 
 Como programador quiero que los soldados se puedan mover con distintos algoritmos. 
-Tareas:
+
+* Tareas:
+-Crear los algoritmos solicitados
 
 Como usuario quiero que los soldados tengan obstáculos que no puedan pasar.
-Tareas:
+
+* Tareas:
+-Crear obstáculos para los soldados
 
 Como usuario quiero que los soldados tengan diferentes ataques.
-Tareas:
+
+* Tareas:
+-Crear diferentes ataques para los soldados
 
 Como usuario quiero que los soldados tengan una animación al atacar.
-Tareas:
+
+* Tareas:
 
 Como usuario quiero tener una pantalla que me muestre lo que pasa.
-Tareas:
+
+* Tareas:
+-Crear una mini terminal que muestra información relevante del juego
 
 Como usuario quiero que los soldados y los enemigos tengan una barra de estamina.
-Tareas:
+
+* Tareas:
+-crear barra de estamina sobre los soldados 
 
 Como como usuario quiero tener diferentes niveles.
-Tareas:
+
+* Tareas:
+-Crear función que genere automáticamente los niveles siguientes.
 
 Como usuario quiero tener un aumento progresivo en la dificultad del juego.
-Tareas:
+
+* Tareas:
+-Crear un algoritmo genético
+-Aplicar este algoritmo a los enemigos.
+-Crear nuevas generaciones, con mayor dificultad, al ir incrementando los niveles.
 
 
 ***
