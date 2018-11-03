@@ -84,5 +84,54 @@
 * Yo como usuario quiero tener un aumento progresivo en la dificultad del juego.
 
 
+***
+# Plan de iteraciones:
+
+
+
+
+
+***
+# Descomposición de cada user story en tareas:
+ 
+Como usuario quiero soldados que interactúan con el medio.
+Tareas:
+
+Como usuario quiero enemigos con los cuales luchar.
+Tareas:
+
+Como usuario quiero una gema que me permita pasar a otro nivel.
+Tareas:
+
+Como usuario quiero que los soldados respondan a mi click
+Tareas:
+
+Como programador quiero que los soldados se puedan mover con distintos algoritmos. 
+Tareas:
+
+Como usuario quiero que los soldados tengan obstáculos que no puedan pasar.
+Tareas:
+
+Como usuario quiero que los soldados tengan diferentes ataques.
+Tareas:
+
+Como usuario quiero que los soldados tengan una animación al atacar.
+Tareas:
+
+Como usuario quiero tener una pantalla que me muestre lo que pasa.
+Tareas:
+
+Como usuario quiero que los soldados y los enemigos tengan una barra de estamina.
+Tareas:
+
+Como como usuario quiero tener diferentes niveles.
+Tareas:
+
+Como usuario quiero tener un aumento progresivo en la dificultad del juego.
+Tareas:
+
+
+***
+# Asignación de tareas a cada miembro del equipo.
 
 
