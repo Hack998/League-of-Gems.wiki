@@ -8,7 +8,7 @@ Se creo en si variante de A*, con el fin de ahorrar tiempo. Se función es busca
 
 ## Dijkstra: 
 
-Se función es buscar la ruta más corta a partir de una matriz que posee le peso acumulativo de cada ruta.
+Su función es buscar la ruta más corta a partir de una matriz que posee le peso acumulativo de cada ruta.
 
 ## Prim: 
 
@@ -16,4 +16,4 @@ Su función es buscar la ruta más corta a partir de una matriz de nodos, los cu
 
 ## Kruskal:
 
-Se función es buscar la ruta más corta a partir de un matriz que se llena según el peso más pequeño.
+Su función es buscar la ruta más corta a partir de un matriz que se llena según el peso más pequeño.
